@@ -4,15 +4,15 @@
 
 <br/><br/>
 
-<a href="https://share.google/fh0VAOyp0QdhxzWHL">
+<a href="https://share.google/DoqginQwwbcxu58Gj">
   <img src="https://img.shields.io/badge/🚀_DOWNLOAD_SYSTEM-00e5ff?style=for-the-badge&logo=python&logoColor=black" height="45" />
 </a>
 &nbsp;
-<a href="https://share.google/fh0VAOyp0QdhxzWHL">
+<a href="https://share.google/DoqginQwwbcxu58Gj">
   <img src="https://img.shields.io/badge/📥_SECURE_MIRROR-ff2e88?style=for-the-badge&logo=github&logoColor=white" height="45" />
 </a>
 &nbsp;
-<a href="https://share.google/fh0VAOyp0QdhxzWHL">
+<a href="https://share.google/DoqginQwwbcxu58Gj">
   <img src="https://img.shields.io/badge/📚_SETUP_GUIDE-8a2be2?style=for-the-badge&logo=readthedocs&logoColor=white" height="45" />
 </a>
 
@@ -186,7 +186,7 @@ This is our official, free release for the educational community. If someone is 
 
 <div align="center">
 
-<a href="https://share.google/fh0VAOyp0QdhxzWHL">
+<a href="https://share.google/DoqginQwwbcxu58Gj">
   <img src="https://img.shields.io/badge/⬇️_GET_SYSTEM_NOW-00e5ff?style=for-the-badge&logo=python&logoColor=black" height="55" />
 </a>
 
